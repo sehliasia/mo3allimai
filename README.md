@@ -920,22 +920,3 @@ Plusieurs axes peuvent être envisagés pour enrichir le projet :
 ---
 
 
-# 22 — Auteur
-
-**Mo3allimAI** — Projet d'assistance pédagogique intelligente.
-
-Développement et contributions :
-
-**Sehli Asia**
-
-Projet réalisé dans le cadre d'une expérience de développement en intelligence artificielle chez Sanad Global Solutions.
-
----
-
-\<p align="center">
-&#x20; \<strong>Mo3allimAI\</strong>
-&#x20; \<br/>
-&#x20; Transformer les connaissances documentaires en ressources pédagogiques exploitables.
-&#x20; \<br/>\<br/>
-&#x20; \<em>L'intelligence artificielle comme partenaire de l'enseignant.\</em>
-\</p>
